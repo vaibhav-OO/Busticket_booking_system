@@ -1,0 +1,196 @@
+/*
+Color Palette:
+- Primary Red: #d84e55
+- Background: #f7f7f7
+- Text: #333
+- Muted Text: #666
+- White: #fff
+- Accent Blue: #347BFF
+*/
+
+/* General Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f7f7f7;
+    color: #333;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+/* Redbus Inspired UI */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+    font-size: 24px;
+}
+
+.jumbotron {
+    background: linear-gradient(to right, #d84e55, #f76d74);
+    border-radius: 0;
+}
+
+.search-form {
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    margin-top: -80px;
+    position: relative;
+    z-index: 10;
+}
+
+.btn-primary {
+    background-color: #d84e55;
+    border-color: #d84e55;
+    font-weight: 500;
+}
+
+.btn-primary:hover {
+    background-color: #c7444b;
+    border-color: #c7444b;
+}
+
+.bus-listing {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    padding: 20px;
+    transition: all 0.3s ease;
+}
+
+.modal .modal-content {
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.bus-listing:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+}
+
+/* Premium Popups (SweetAlert2 Customization) */
+.swal2-popup {
+    border-radius: 15px !important;
+    font-family: 'Montserrat', sans-serif !important;
+}
+
+.swal2-title {
+    color: #d84e55 !important;
+}
+
+.swal2-confirm {
+    background-color: #d84e55 !important;
+}
+
+/* Realistic Seat Selection */
+.seat-map {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 20px 0;
+    max-width: 250px;
+}
+
+.seat {
+    position: relative;
+    width: 45px;
+    height: 45px;
+}
+
+.seat input[type="checkbox"] {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.seat label {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.seat input[type="checkbox"]:checked + label {
+    background: #d84e55;
+    color: #fff;
+    border-color: #d84e55;
+}
+
+.seat input[type="checkbox"]:disabled + label {
+    background: #e0e0e0;
+    cursor: not-allowed;
+}
+
+.seat-map-legend {
+    margin-top: 20px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.legend-color {
+    width: 20px;
+    height: 20px;
+    border-radius: 5px;
+    margin-right: 10px;
+}
+.neumorphic-btn {
+    background: #f0f2f5;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    box-shadow: 9px 9px 16px rgba(163,177,198,0.6),
+                -9px -9px 16px rgba(255,255,255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.neumorphic-btn:hover {
+    box-shadow: 4px 4px 10px rgba(163,177,198,0.6),
+                -4px -4px 10px rgba(255,255,255, 0.5);
+}
+.glass-card {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+    padding: 30px;
+    margin-bottom: 20px;
+}
+
+
+.dashboard-card-link {
+    display: block;
+    text-decoration: none;
+}
+
+.dashboard-card-link:hover {
+    text-decoration: none;
+}
+
+.dashboard-card h5, .dashboard-card h3 {
+    color: #333;
+}
